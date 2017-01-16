@@ -40,6 +40,8 @@ The database will consist of different types of objects: Students, winners, awar
 ## Challenges 
 The database aspect seems to be the most challenging. It may be difficult to develop the database offline and then incorporate it into their site. For this reason, it may be best to gain access to their site (with Cassidy’s permission), and work internally from there. A second difficulty is that it may be difficult to foresee all the relationships that they want to have between the different objects in the db; they might not even know themselves. Because of this, try to have them give as much detail as possible regarding the information they want in the db. Before writing any code, be precise when telling them exactly what you are planning to have included. Ron and Pat (VP) were very clear in that functionality is their primary desire in regards to this project, so emphasis on this. Additionally, should be very user-friendly/simple.  
 
+## Additional Information Needed
+
 ## Resources 
 * [Django Reference](https://www.djangoproject.com/)
 * [HTML/CSS Reference](http://www.w3schools.com/)
